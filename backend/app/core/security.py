@@ -1,5 +1,5 @@
 from datetime import datetime, timedelta
-
+from app.core.config import SECRET_KEY, ALGORITHM
 from jose import jwt
 from passlib.context import CryptContext
 
